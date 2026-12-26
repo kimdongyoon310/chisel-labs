@@ -1,4 +1,4 @@
-# EE194 Lab 0 -- Chisel Lab
+# ECE595 Lab 0 -- Chisel Lab
 Lab 0: Chisel Lab for UC Berkeley's EE[194](https://www2.eecs.berkeley.edu/Courses/EE194/)/[290-7](https://www2.eecs.berkeley.edu/Courses/EE290/): IC Design Project: 16nm SoC for IoT in Jupyter Notebooks. 
 
 ## Setup for Berkeley Students
