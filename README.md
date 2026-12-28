@@ -1,8 +1,6 @@
 # ECE595 Lab 0 -- Chisel Lab
 Lab 0: Chisel Lab for Purdue ECE595 IC Design and Tapeout: 28nm SOC
 
-Original git repo: UC Berkeley (https://github.com/ucb-ee194-tapeout/chisel-labs)
-
 
 ## Setup for Berkeley Students
 * Go enroll in the GitHub Classroom, grab the URL to your provisioned GitHub repository for this lab.
@@ -36,5 +34,7 @@ The binder link is available here: https://mybinder.org/v2/gh/ucb-ee194-tapeout/
 - Use the file browser to navigate to the lab.
 
 ## Acknowledgements
+Original git repo: UC Berkeley (https://github.com/ucb-ee194-tapeout/chisel-labs)
+
 * `resource/chisel_deps.sc` and `binder` configs are borrowed from the Chisel bootcamp: https://github.com/freechipsproject/chisel-bootcamp
 * This series of labs is adapted from [Scott Beamer](https://scottbeamer.net/)’s [CSE 228A - Agile Hardware Design](https://github.com/agile-hw) lecture demos + labs, with inspiration from the [FreeChipsProject Chisel bootcamp](https://github.com/freechipsproject/chisel-bootcamp).
