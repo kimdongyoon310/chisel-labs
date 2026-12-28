@@ -1,5 +1,8 @@
 # ECE595 Lab 0 -- Chisel Lab
-Lab 0: Chisel Lab for UC Berkeley's EE[194](https://www2.eecs.berkeley.edu/Courses/EE194/)/[290-7](https://www2.eecs.berkeley.edu/Courses/EE290/): IC Design Project: 16nm SoC for IoT in Jupyter Notebooks. 
+Lab 0: Chisel Lab for Purdue ECE595 IC Design and Tapeout: 28nm SOC
+
+Original git repo: UC Berkeley (https://github.com/ucb-ee194-tapeout/chisel-labs)
+
 
 ## Setup for Berkeley Students
 * Go enroll in the GitHub Classroom, grab the URL to your provisioned GitHub repository for this lab.
