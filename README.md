@@ -21,6 +21,10 @@ The binder link is available here: [https://mybinder.org/v2/gh/kimdongyoon310/ch
 - Start Jupyter Notebook via `jupyter notebook` then navigate to the provided url in your browser.
 - Use the file browser to navigate to the lab.
 
+## Submission
+- Submit .ipynb files for part1 ~ part5
+
+
 ## Acknowledgements
 * This git is adopted from UC Berkeley's ee194-tapeout course. (https://github.com/ucb-ee194-tapeout/chisel-labs)
 * `resource/chisel_deps.sc` and `binder` configs are borrowed from the Chisel bootcamp: https://github.com/freechipsproject/chisel-bootcamp
