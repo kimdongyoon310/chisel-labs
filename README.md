@@ -1,6 +1,15 @@
 # ECE595 Lab 0 -- Chisel Lab
 Lab 0: Chisel Lab for Purdue ECE595 IC Design and Tapeout: 28nm SOC
 
+
+## Local Installation
+- To avoid [Binder's] limitation of discarding work after 10 minutes of idle time, you can set up a local development environment.
+- For local development the install script will install JupyterLab to a virtual environment assuming python3 is available and will install the Scala kernel 'Almond'.
+- To run the script run via commandline: `./install.sh`.
+- Activate the environment via `source chisel_nb_env/bin/activate`.
+- Start Jupyter Notebook via `jupyter notebook` then navigate to the provided url in your browser.
+- Use the file browser to navigate to the lab.
+
 ## Binder
 The binder link is available here: [https://mybinder.org/v2/gh/kimdongyoon310/chisel-labs/HEAD?urlpath=lab]
 * Binder will discard any work after 10 minutes of idle time, for prolonged work, we highly suggest you [setup locally](#local-installation).
@@ -9,17 +18,9 @@ The binder link is available here: [https://mybinder.org/v2/gh/kimdongyoon310/ch
 
 <img src="./images/Launcher.png">
 
-* Once cloned, `cd` into the lab folder, run `chmod +x bInstall.sh`, then `./bInstall.sh`. This installs the Scala kernel onto your Jupyter Notebook instance.
+<!-- * Once cloned, `cd` into the lab folder, run `chmod +x bInstall.sh`, then `./bInstall.sh`. This installs the Scala kernel onto your Jupyter Notebook instance. -->
 * After installation, open **part1/part1.ipynb** (NOT **part0/part0.ipynb**) to get started! 
 
-
-## Local Installation
-- To avoid [Binder's](#setup-for-non-berkeley-students) limitation of discarding work after 10 minutes of idle time, you can set up a local development environment.
-- For local development the install script will install JupyterLab to a virtual environment assuming python3 is available and will install the Scala kernel 'Almond'.
-- To run the script run via commandline: `./install.sh`.
-- Activate the environment via `source chisel_nb_env/bin/activate`.
-- Start Jupyter Notebook via `jupyter notebook` then navigate to the provided url in your browser.
-- Use the file browser to navigate to the lab.
 
 ## Submission
 - Submit .ipynb files for part1 ~ part5
