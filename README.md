@@ -2,7 +2,7 @@
 Lab 0: Chisel Lab for Purdue ECE595 IC Design and Tapeout: 28nm SOC
 
 ## Binder
-The binder link is available here: [https://mybinder.org/v2/gh/ucb-ee194-tapeout/chisel-labs/HEAD](https://mybinder.org/v2/gh/kimdongyoon310/chisel-labs/HEAD?urlpath=lab)
+The binder link is available here: [https://mybinder.org/v2/gh/kimdongyoon310/chisel-labs/HEAD?urlpath=lab]
 * Binder will discard any work after 10 minutes of idle time, for prolonged work, we highly suggest you [setup locally](#local-installation).
 
 * On the Launch page (if you don't see this, click the "+" button on the top tabs bar), Click "Terminal". If you don't see the bar at the top, you might need to exit "Simple" mode using the dial at the bottom left of your window.
